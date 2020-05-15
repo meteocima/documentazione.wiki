@@ -1,0 +1,1 @@
+* [Calcolare temperatura dewpoint da umidità relativa e temperatura](https://en.wikipedia.org/wiki/Dew_point#Calculating_the_dew_point)
