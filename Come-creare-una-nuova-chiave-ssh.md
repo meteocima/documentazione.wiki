@@ -33,5 +33,7 @@ Inserire, alla fine di questo file, tutte le righe del file `id_rsa.galileo.2020
 
 
 
-
+6) collegarsi a dumbo ed installare la stessa chiave anche lì.
+ 
+7) modificare lo script /root/wps19.sh in modo che utilizzi la chiave appena installata.
  
