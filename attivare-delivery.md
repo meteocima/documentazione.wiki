@@ -17,7 +17,7 @@ send_to_dds.sh /share/wrf_liguria/regrid_wrf/rg_wrf-30052020_00UTC/ 202005300000
 4) Per riconsegnare la DA:
 
 ```
-send_to_dds_test.sh /share/wrf_liguria/regrid_wrf/rg_wrf-30052020_00UTC/ 202005300000
+send_to_dds_test.sh /share/wrf_liguria/regrid_wrf/rg_wrfda-30052020_00UTC/ 202005300000
 ```
 
 > Le date e ore vanno naturalmente sostituite con quelle della run da consegnare. Fare attenzione che la prima è in formato DDMMYYYY_HH e la seconda YYYYMMDDHHmm (coi minuti sempre a 0)
