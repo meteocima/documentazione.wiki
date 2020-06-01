@@ -33,3 +33,37 @@ DA-Ita:
 ```bash
 sudo systemctl restart wrfita
 ```
+
+## Per far partire una run:
+
+
+DA:
+```bash
+wget http://localhost:8091/api/da/YYYYMMDDHH/HOURS
+```
+_sostituire data/ora con quella appropriata, ed HOURS con il numero di ore totale della run +6ore per l'assimilazione (es. 54 per fare 48 ore)_
+
+
+OL:
+```bash
+wget -O - http://localhost:8082/wrf/YYYYMMDDHH/HOURS
+
+```
+_sostituire data/ora con quella appropriata, ed HOURS con il numero di ore totale della run
+
+
+DA-Ita:
+```bash
+wget -O - http://localhost:8092/api/da/YYYYMMDDHH/HOURS/3/NUMSERVERS
+```
+_sostituire data/ora con quella appropriata, ed HOURS con il numero di ore totale della run (le ore aggiguntive per l'assimilazione sono calcolate in automatico)_
+Sostituire NUMSERVERS con il numero di server che si vuole utilizzare da 1 a 3. I server utilizzati sono:
+1) timoteo
+2) timoteo e jimcorvo
+3) dumbo, timoteo e jimcorvo
+
+
+## Per rilanciare i processi UPP della OL:
+```bash
+wget -O - http://localhost:8082/api/upp/2019110600/a/46/47
+```
