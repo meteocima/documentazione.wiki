@@ -69,3 +69,12 @@ wget -O - http://localhost:8082/api/upp/YYYYMMDDHH/a/START/END
 ```
 
 _sostituire data/ora con quella appropriata, ed HOURS con il numero di ore totale della run. Start è la prima ora da rielaborare, END l'ultima (indicate come progressivo dalla 1 ora della run fino alla 48)_
+
+## Nota sulla OL.
+
+Mentre le due run DA gestiscono direttamente i processi WRF, ed è quindi sufficiente far ripartire il monitor per rilanciare il tutto, per la run OL il monitor è un semplice "osservatore" che si limita a scaricare i risultati man mano che li trova e lanciare per ognuno i processi UPP su Galileo.
+Per far ripartire WPS e run su Galileo, è necessario collegarsi a Dumbo e lanciare come root questo processo:
+```bash
+sudo /root/wps19.sh
+```
+
