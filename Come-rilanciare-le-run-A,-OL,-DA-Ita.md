@@ -1,5 +1,6 @@
-1) Collegarsi alla 213
-2) Per visualizzare il log delle run:
+Collegarsi alla 213
+
+## Per visualizzare il log delle run:
 
 DA:
 ```bash
@@ -16,7 +17,7 @@ DA-Ita:
 sudo journalctl -u wrfita -n 2000 -f
 ```
 
-3) Per riavviare i servizi dei monitor:
+## Per riavviare i servizi dei monitor:
 
 DA:
 ```bash
