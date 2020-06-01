@@ -65,5 +65,7 @@ Sostituire NUMSERVERS con il numero di server che si vuole utilizzare da 1 a 3. 
 
 ## Per rilanciare i processi UPP della OL:
 ```bash
-wget -O - http://localhost:8082/api/upp/2019110600/a/46/47
+wget -O - http://localhost:8082/api/upp/YYYYMMDDHH/a/START/END
 ```
+
+_sostituire data/ora con quella appropriata, ed HOURS con il numero di ore totale della run. Start è la prima ora da rielaborare, END l'ultima (indicate come progressivo dalla 1 ora della run fino alla 48)_
