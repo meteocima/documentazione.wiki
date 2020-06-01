@@ -49,7 +49,7 @@ OL:
 wget -O - http://localhost:8082/wrf/YYYYMMDDHH/HOURS
 
 ```
-_sostituire data/ora con quella appropriata, ed HOURS con il numero di ore totale della run
+_sostituire data/ora con quella appropriata, ed HOURS con il numero di ore totale della run_
 
 
 DA-Ita:
@@ -57,7 +57,7 @@ DA-Ita:
 wget -O - http://localhost:8092/api/da/YYYYMMDDHH/HOURS/3/NUMSERVERS
 ```
 _sostituire data/ora con quella appropriata, ed HOURS con il numero di ore totale della run (le ore aggiguntive per l'assimilazione sono calcolate in automatico)_
-Sostituire NUMSERVERS con il numero di server che si vuole utilizzare da 1 a 3. I server utilizzati sono:
+_Sostituire NUMSERVERS con il numero di server che si vuole utilizzare da 1 a 3. I server utilizzati sono_:
 1) timoteo
 2) timoteo e jimcorvo
 3) dumbo, timoteo e jimcorvo
