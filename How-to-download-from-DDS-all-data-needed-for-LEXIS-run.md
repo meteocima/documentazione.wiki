@@ -25,10 +25,10 @@ the request body must be formatted as `application/x-www-form-urlencoded` and mu
 The body must include following fields:
 
 * grant_type=password
-* username=<provided to you by CIMA>
-* password=<provided to you by CIMA>
+* username=[provided to you by CIMA]
+* password=[provided to you by CIMA]
 * client_id=webdrops_api
-* client_secret=<provided to you by CIMA>
+* client_secret=[provided to you by CIMA]
 
 On success, you'll receive a JSON formatted response, containing an "access_token" field you can use to authenticate subsequent requests, using a Bearer Token authorization header.
 
