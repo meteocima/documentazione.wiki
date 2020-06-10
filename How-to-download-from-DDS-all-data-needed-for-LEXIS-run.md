@@ -1,4 +1,6 @@
-## WPS
+# WPS
+
+WPS need the following external data to run:
 
 * Static geographic data - https://www2.mmm.ucar.edu/wrf/users/download/get_sources_wps_geog.html
 * GFS model data - used for italian case studies
@@ -14,7 +16,7 @@ E.g. to forecast from 2020-06-10 00:00 upto 2020-06-11 00:00, we'll need:
 * 2020-06-09 21:00
 * from 2020-06-10 00:00 upto 2020-06-11 00:00
 
-## DDS Authentication 
+# DDS Authentication 
 
 DDS use Key Kloak for authentication. You need to obtain a token in order to authenticate any following requests.
 To get a token, issue a POST request to `https://testauth.cimafoundation.org/auth/realms/webdrops/protocol/openid-connect/token`
@@ -30,16 +32,12 @@ The body must include following fields:
 
 On success, you'll receive a JSON formatted response, containing an "access_token" field you can use to authenticate subsequent requests, using a Bearer Token authorization header.
 
-## Risico
-
-## Continuum
-
-## WRFDA
+# WRFDA
 
 All this requests need to be authenticate using a Bearer Token authorization header obtained as explained above.
 Service temporary base URL is `http://172.16.104.16:8020/app/`. It will be changed once the service will be publicly available.
 
-### Retrieve wunderground station data:
+## Retrieve wunderground station data:
 
 WRFDA can assimilate the following variables from wunderground stations:
 
@@ -104,7 +102,22 @@ _dates must be in YYYYMMDDhhmm format, and in UTC timezone_
 
 _dates must be in YYYYMMDDhhmm format, and in UTC timezone_
 
-### Retrieve radar data
+> In a run that start at moment N, WRFDA need to assimilate 3 instant in time: N, N-3H, N-6H.
+These 3 moments can be downloaded with 3 sets of http requests for the 3 specific moment, or otherwise
+with a unique http call that download all data from N-6H to N.
 
-http://dds.cimafoundation.org/dds/rest/drops_coverages/coverage/RADAR_DPC_HDF5_CAPPI/201912130000/CAPPI2/-/all
+## Retrieve radar data
+
+Our WRFDA run also assimilates radar data, with the same timing as the personal weather stations (N, N-3H, N-6H).
+For each one of these needed instants, three sets of data are needed for the different levels. These dataset have ids CAPPI2, CAPPI3, CAPPI5.
+
+You can download the datasets issuing GET authenticated requests to the following URL:
+
+`coverages/data/RADAR_DPC_HDF5_CAPPI/<DATETIME>/<DATASETID>/-/all`
+
+For each requests, on success you'll receive a netcdf file containing the requested radar data.
+
+## Risico
+
+## Continuum
 
