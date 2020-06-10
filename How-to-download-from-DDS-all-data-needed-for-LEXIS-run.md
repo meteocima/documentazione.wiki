@@ -92,7 +92,7 @@ _dates must be in YYYYMMDDhhmm format, and in UTC timezone_
 
 * To bulk download data for multiple sensors in a single call, issue a POST request to URL `sensors/data/<SENSOR CLASS>` with this JSON body:
 
-```json
+```
 {
     "sensorClass": "<SENSOR CLASS>",
     "from": "<START DATE>",
