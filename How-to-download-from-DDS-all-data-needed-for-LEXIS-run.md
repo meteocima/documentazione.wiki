@@ -14,6 +14,20 @@ E.g. to forecast from 2020-06-10 00:00 upto 2020-06-11 00:00, we'll need:
 * 2020-06-09 21:00
 * from 2020-06-10 00:00 upto 2020-06-11 00:00
 
+## DDS
+
+To get a token, issue a POST request to `https://testauth.cimafoundation.org/auth/realms/webdrops/protocol/openid-connect/token`
+the request body must be formatted as `application/x-www-form-urlencoded` and must include the relative Content-Type header.
+
+The body must include following fields:
+
+* grant_type=password
+* username=<provided to you by CIMA>
+* password=<provided to you by CIMA>
+* client_id=webdrops_api
+* client_secret=<provided to you by CIMA>
+
+
 
 ## Risico
 
