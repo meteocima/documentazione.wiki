@@ -39,7 +39,7 @@ On success, you'll receive a JSON formatted response, containing an "access_toke
 All this requests need to be authenticate using a Bearer Token authorization header obtained as explained above.
 Service temporary base URL is `http://172.16.104.16:8020/app/`. It will be changed once the service will be publicly available.
 
-## Access wunderground station data
+### Retrieve wunderground station data:
 
 WRFDA can assimilate the following variables from wunderground stations:
 
@@ -50,10 +50,11 @@ WRFDA can assimilate the following variables from wunderground stations:
 * BAROMETRO -> pressure
 * DIREZIONEVENTO -> wind direction
 
-> <Dewetra sensor class> -> <variable name>
+```<Dewetra sensor class> -> <variable name>```
 
-For each one of these sensor classes, you can download a list of all available station by issuing an authenticated GET request on
-/sensors/list/<SENSOR NAME>. You will receive a JSON file in the following format:
+For each one of these sensor classes, we will provide by some meaning, a file that contains the ids of all stations to download for each one of the case study dates. We pre-filtered the data of these stations to exclude the ones that are not performing well for the date of the study. 
+
+Alternatively if you have to assimilate a different date, you can download a list of all available stations by issuing an authenticated GET request on URL `/sensors/list/<SENSOR NAME>`. You will receive a JSON file in the following format:
 
 ```json
 {
@@ -83,10 +84,24 @@ For each one of these sensor classes, you can download a list of all available s
 ]
 ```
 
+You must save each station "id" field for later.
 
+* To dowload data for a single id, you have to issue an authenticated GET to this URL:
+`sensors/data/<SENSOR CLASS>/<SENSOR ID>/?from=<START DATE>&to=<END DATE>`
+The dates must be in YYYYMMDDhhmm format, and in UTC timezone.
 
+* To bulk download data for multiple calls, issue a POST request to URL `sensors/data/<SENSOR CLASS>` with this JSON body:
 
-sensors/list/PLUVIOMETRO/
+```json
+{
+    "sensorClass": "<SENSOR CLASS>",
+    "from": "<START DATE>",
+    "to": "<END DATE>",
+    "ids": [<LIST OF SENSORS ID>]
+}
+```
+
+__The dates must be in YYYYMMDDhhmm format, and in UTC timezone.__
 
 
 
