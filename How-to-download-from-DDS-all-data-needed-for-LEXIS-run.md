@@ -117,7 +117,28 @@ You can download the datasets issuing GET authenticated requests to the followin
 
 For each requests, on success you'll receive a netcdf file containing the requested radar data.
 
+## Continuum
+
+Continuum needs wunderground station data from 48H (or 60H? _TO BE DEFINED_) before the start of the run. The datasets can be downloaded as explained for the WRFDA part.
+
+However, the needed sensors are differents:
+
+* IGROMETRO.json    -> relative humidity
+* TERMOMETRO.json -> air temperature
+* PLUVIOMETRO.json -> precipitation
+* ANEMOMETRO.json -> wind speed
+* _TO BE DEFINED_ -> incoming radiation
+
+> if needed, the data for the common sensors that are shared with WRFDA can be downloaded only once. WRFDA scripts will ignore additional dates that it doesn't use. 
+
 ## Risico
 
-## Continuum
+Risico could make use of the following sensors data:
+
+* TERMOMETRO.json -> air temperature
+* PLUVIOMETRO.json -> precipitation
+* IGROMETRO.json    -> relative humidity
+
+_TO BE DEFINED_ with which timelines?
+
 
