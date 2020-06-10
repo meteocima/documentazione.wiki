@@ -34,6 +34,7 @@ On success, you'll receive a JSON formatted response, containing an "access_toke
 
 # WRFDA
 
+WRFDA can assimilate data of wunderground stations. These can be downloaded issuing various requests as explained below.
 All this requests need to be authenticate using a Bearer Token authorization header obtained as explained above.
 Service temporary base URL is `http://172.16.104.16:8020/app/`. It will be changed once the service will be publicly available.
 
