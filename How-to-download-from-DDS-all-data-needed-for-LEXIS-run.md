@@ -88,9 +88,10 @@ You must save each station "id" field for later.
 
 * To dowload data for a single id, you have to issue an authenticated GET to this URL:
 `sensors/data/<SENSOR CLASS>/<SENSOR ID>/?from=<START DATE>&to=<END DATE>`
-The dates must be in YYYYMMDDhhmm format, and in UTC timezone.
 
-* To bulk download data for multiple calls, issue a POST request to URL `sensors/data/<SENSOR CLASS>` with this JSON body:
+_dates must be in YYYYMMDDhhmm format, and in UTC timezone_
+
+* To bulk download data for multiple sensors in a single call, issue a POST request to URL `sensors/data/<SENSOR CLASS>` with this JSON body:
 
 ```json
 {
@@ -101,7 +102,9 @@ The dates must be in YYYYMMDDhhmm format, and in UTC timezone.
 }
 ```
 
-__The dates must be in YYYYMMDDhhmm format, and in UTC timezone.__
+_dates must be in YYYYMMDDhhmm format, and in UTC timezone_
 
+### Retrieve radar data
 
+http://dds.cimafoundation.org/dds/rest/drops_coverages/coverage/RADAR_DPC_HDF5_CAPPI/201912130000/CAPPI2/-/all
 
