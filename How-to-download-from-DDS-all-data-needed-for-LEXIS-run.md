@@ -140,6 +140,4 @@ Risico could make use of the following sensors data:
 * PLUVIOMETRO.json -> precipitation
 * IGROMETRO.json    -> relative humidity
 
-_TO BE DEFINED_ with which timelines?
-
-
+Risico needs station data for 72H before the start of the run.
