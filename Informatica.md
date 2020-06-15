@@ -1,4 +1,4 @@
-* [Come rilanciare le Run OL,DA e DAIta](come-rilanciare-run)
+* [Come rilanciare le Run OL,DA e DAIta](Come-rilanciare-le-run-DA%2C-OL%2C-DA-Ita/_edit)
 * [Attivare la delivery DA e OL](attivare-delivery)
 * [Come creare una nuova chiave ssh](Come-creare-una-nuova-chiave-ssh)
 * [Specifiche del formato di input di wrfda `Little-r`](https://www2.mmm.ucar.edu/wrf/users/wrfda/OnlineTutorial/Help/littler.html)
