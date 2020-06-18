@@ -120,7 +120,7 @@ For each requests, on success you'll receive a netcdf file containing the reques
 
 ## Continuum
 
-Continuum needs wunderground station data from 48H (or 60H? _TO BE DEFINED_) before the start of the run. The datasets can be downloaded as explained for the WRFDA part.
+Continuum needs wunderground station data from 60H before the start of the run. The datasets can be downloaded as explained for the WRFDA part.
 
 However, the needed sensors are differents:
 
