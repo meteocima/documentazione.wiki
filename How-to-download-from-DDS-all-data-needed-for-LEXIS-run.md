@@ -130,8 +130,6 @@ However, the needed sensors are differents:
 * ANEMOMETRO.json -> wind speed
 * _TO BE DEFINED_ -> incoming radiation
 
-> if needed, the data for the common sensors that are shared with WRFDA can be downloaded only once. WRFDA scripts will ignore additional dates that it doesn't use. 
-
 ## Risico
 
 Risico could make use of the following sensors data:
