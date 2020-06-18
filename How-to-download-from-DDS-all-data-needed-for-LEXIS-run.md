@@ -124,18 +124,18 @@ Continuum needs wunderground station data from 60H before the start of the run. 
 
 However, the needed sensors are differents:
 
-* IGROMETRO.json    -> relative humidity
-* TERMOMETRO.json -> air temperature
-* PLUVIOMETRO.json -> precipitation
-* ANEMOMETRO.json -> wind speed
-* _TO BE DEFINED_ -> incoming radiation
+* IGROMETRO    -> relative humidity
+* TERMOMETRO -> air temperature
+* PLUVIOMETRO -> precipitation
+* ANEMOMETRO -> wind speed
+* RADIOMETRO -> incoming radiation
 
 ## Risico
 
 Risico could make use of the following sensors data:
 
-* TERMOMETRO.json -> air temperature
-* PLUVIOMETRO.json -> precipitation
-* IGROMETRO.json    -> relative humidity
+* TERMOMETRO -> air temperature
+* PLUVIOMETRO -> precipitation
+* IGROMETRO    -> relative humidity
 
 Risico needs station data for 72H before the start of the run.
