@@ -6,3 +6,4 @@
 # LEXIS
 
 * [Spiegone su download dei dati da CIMA DDS](download-from-dds)
+* [Bignami processi GO di gestione delle run](bignami)
