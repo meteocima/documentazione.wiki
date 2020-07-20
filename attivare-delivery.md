@@ -1,4 +1,4 @@
-# Come rilanciare gli script di delivery di DA e OL
+# Come rilanciare gli script di delivery Dewetra di DA e OL
 
 1) collegarsi a drihm
 2) I comandi vanno eseguiti come utente `antonio`:
@@ -36,4 +36,17 @@ sudo ssh -i /home/wrfprod/.ssh/id_rsa.wrfprod wrfprod@130.251.104.19 ls /share/a
 ```
 
 
+# Come consegnare a mano un file WRFOUT mancante
 
+Attualmente i file wrfout uppdati sono su dumbo, nei percorsi
+/home/UPPV2.2/postprd00_<HOUR> oppure /home/UPPV2.2/postprd12_<HOUR>
+per le run di mattina e sera. I file sono nominati WRFPRS_d03.<HOUR>,
+vanno rinominati in wrfcima_YYYYMMDDHH-HOUR.grb2 prima di copiarli a
+mano. Oppure, si può usare http://localhost:8091/api/upp per rilanciare il processo UPP dal
+monitor, in questo caso il file OUT ed anche il file AUX vengono
+riconsegnati a tutti i destinatari.
+
+# Come riavviare i monitor
+
+Sì puo' usare il comando `sudo systemctl restart wrfda` per la DA, `sudo systemctl restart wrfm`
+per la OL e `sudo systemctl restart wrfita` per la ITA
