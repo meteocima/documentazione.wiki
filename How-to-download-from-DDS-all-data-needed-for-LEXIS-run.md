@@ -1,3 +1,31 @@
+# GFS data
+
+Various part of the simulations requires GFS data as input.
+GFS are organized in dataset, with every dataset containing 
+384 hours of forecast, 1 hour of initial conditions and 1 file 
+of analysis.
+
+Also, the nooa service to download the data is able to filter 
+a subregion of interested, thus greatly reducing size of 
+downloaded data.
+
+Each file can be downloaded using following URLs:
+
+```curl
+https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?file=gfs.t${ds_hour}z.pgrb2.0p25.${fileno}&all_lev=on&all_var=on&subregion=&leftlon=${leftlon}&rightlon=${rightlon}&toplat=${toplat}&bottomlat=${bottomlat}&dir=%2Fgfs.${ds_date}%2F${ds_hour}
+```
+
+where the various variable represents: 
+
+- **ds_date**: the date of start of the dataset (format YYYYMMDD)
+- **ds_hour**: the hour of start of the dataset (format HH)
+- **leftlon,rightlon,toplat,bottomlat**: boundaries of requested subregion
+- **fileno**: file of the dataset to download, set to:
+     _anl_ for analysis file
+     _f000_ for initial conditions
+     _f000_-_f384_ for forecasted hours
+ 
+
 # WPS
 
 WPS need the following external data to run:
