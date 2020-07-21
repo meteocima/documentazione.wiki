@@ -1,9 +1,9 @@
 # GFS data
 
-Various part of the simulations requires GFS data as input.
-GFS are organized in dataset, with every dataset containing 
+Various components of the simulations requires GFS data as input.
+GFS are organized in datasets, with every dataset containing 
 384 hours of forecast, 1 hour of initial conditions and 1 file 
-of analysis.
+of analysis (available at 00, 06, 12 and 18UTC a given day).
 
 Also, the nooa service to download the data is able to filter 
 a subregion of interested, thus greatly reducing size of 
@@ -18,7 +18,7 @@ https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?file=gfs.t${ds_hour}z.pg
 where the various variable represents: 
 
 - **ds_date**: the date of start of the dataset (format YYYYMMDD)
-- **ds_hour**: the hour of start of the dataset (format HH)
+- **ds_hour**: the hour of start of the dataset (format HH, eg. 00, 06, 12, 18)
 - **leftlon,rightlon,toplat,bottomlat**: boundaries of requested subregion
 - **fileno**: file of the dataset to download, set to:
      _anl_ for analysis file
@@ -44,6 +44,10 @@ E.g. to forecast from 2020-06-10 00:00 upto 2020-06-11 00:00, we'll need:
 * 2020-06-09 21:00
 * from 2020-06-10 00:00 upto 2020-06-11 00:00
 
+in practice for the free run starting  from 2020-06-10 00:00 up to 2020-06-11 00:00, we will have to download GFS data with 
+
+• ds_date: the date of start of the dataset (format YYYYMMDD) = 20200608
+• ds_hour: the hour of start of the dataset (format HH)   = 18
 # DDS Authentication 
 
 DDS use Key Kloak for authentication. You need to obtain a token in order to authenticate any following requests.
