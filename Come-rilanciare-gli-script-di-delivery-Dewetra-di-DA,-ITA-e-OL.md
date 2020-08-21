@@ -1,4 +1,3 @@
-# Come rilanciare gli script di delivery Dewetra di DA e OL
 
 1) collegarsi a drihm
 2) I comandi vanno eseguiti come utente `antonio`:
