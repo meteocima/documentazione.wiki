@@ -22,21 +22,37 @@ send_to_dds_test.sh /share/wrf_liguria/regrid_wrf/rg_wrfda-30052020_00UTC/ 20200
 
 > Le date e ore vanno naturalmente sostituite con quelle della run da consegnare. Fare attenzione che la prima è in formato DDMMYYYY_HH e la seconda YYYYMMDDHHmm (coi minuti sempre a 0)
 
+4) Per riconsegnare la ITA:
 
-5) Per verificare che il file sia stato consegnato sulla 19:
-
-x la OL:
 ```
-sudo ssh -i /home/wrfprod/.ssh/id_rsa.wrfprod wrfprod@130.251.104.19 ls /share/archivio/experience/data/MeteoModels/WRF_ARPAL/2020/05/30/0000
+send_to_dds_ita.sh /home/antonio/wrf_liguria/regrid_wrf/rg_wrfita-13082020_00UTC/ 202008130000
 ```
 
-x la DA:
-```
-sudo ssh -i /home/wrfprod/.ssh/id_rsa.wrfprod wrfprod@130.251.104.19 ls /share/archivio/experience/data/MeteoModels/WRF_TEST/2020/05/30/0000
-```
+> Le date e ore vanno naturalmente sostituite con quelle della run da consegnare. Fare attenzione che la prima è in formato DDMMYYYY_HH e la seconda YYYYMMDDHHmm (coi minuti sempre a 0)
 
 
-# Come consegnare a mano un file WRFOUT mancante
+
+
+5) Per verificare che i file siano stati consegnato sulla 19, verificare le suegenti directory:
+
+_per eseguire un ls sulla 19, usare `sudo ssh -i /home/wrfprod/.ssh/id_rsa.wrfprod wrfprod@130.251.104.19 ls DIR`_
+
+__x la OL:__
+
+dominio /share/archivio/experience/data/MeteoModels/WRF_ARPAL/2020/05/30/0000 
+dominio 1: /share/archivio/experience/WRF_WORLD/Native
+
+__x la DA:__
+```
+/share/archivio/experience/data/MeteoModels/WRF_TEST/
+```
+
+x la ITA:
+
+* dominio 2: /share/archivio/experience/data/MeteoModels/WRF_DA_ITA_d02
+* dominio 3: /share/archivio/experience/data/MeteoModels/WRF_DA_ITA_d03
+
+# Come consegnare a mano un file WRFOUT mancante della DA
 
 Attualmente i file wrfout uppdati sono su dumbo, nei percorsi
 /home/UPPV2.2/postprd00_<HOUR> oppure /home/UPPV2.2/postprd12_<HOUR>
