@@ -46,10 +46,10 @@ _sostituire data/ora con quella appropriata, ed HOURS con il numero di ore total
 
 OL:
 ```bash
-wget -O - http://localhost:8082/api/wrf/YYYYMMDDHH/HOURS
+wget -O - http://localhost:8082/api/monitor-today
 
 ```
-_sostituire data/ora con quella appropriata, ed HOURS con il numero di ore totale della run_
+_questa chiamata rilancia in automatico la run della giornata corrente_
 
 
 DA-Ita:
