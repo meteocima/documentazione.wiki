@@ -46,7 +46,7 @@ sudo systemctl stop wrfita
 
 # copiare il nuovo eseguibile (se volete, fate una copia dell'esistente in modo da 
 # poterlo ripristinare in caso di problemi)
-sudo cp wrfita /usr/local/bin/wrfita
+sudo cp /home/wrfprod/src/wrfita/wrfita /usr/local/bin/wrfita
 
 # avviare il servizio di sistema con il nuovo eseguibile:
 sudo systemctl start wrfita
