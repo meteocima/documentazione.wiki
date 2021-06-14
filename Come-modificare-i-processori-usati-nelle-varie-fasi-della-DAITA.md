@@ -36,7 +36,10 @@ go build -o wrfita -ldflags="-X main.RealProcCount=24 -X main.WrfProcCount=36" .
 # alla fine del comando precedente, dovreste avere nella stessa directory
 # un file eseguibile chiamato wrfita. Le costanti che non specificate, mantengono il 
 # valore che hanno nei sorgenti (attualmente, il valore che vedete qui sopra)
-# potete procedere con il deploy in questo modo:
+# potete procedere con il deploy in questo modo. Potete verificare il numero di 
+# processori che avete configurato usando
+./wrfita -q
+
 
 # ridiventare il proprio normale utente:
 exit
