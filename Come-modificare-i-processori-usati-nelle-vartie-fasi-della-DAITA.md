@@ -29,7 +29,8 @@ cd /home/wrfprod/src/wrfita
 # caricare il compilatore golang
 source "/home/wrfprod/.gvm/scripts/gvm"
 
-# compilare l'eseguibile, (in questo esempio, alterando il valore dei processori per real.exe e wrf.exe a 24 e 36):
+# compilare l'eseguibile, (in questo esempio, alterando il valore dei 
+# processori per real.exe e wrf.exe a 24 e 36):
 go build -o wrfita -ldflags="-X main.RealProcCount=24 -X main.WrfProcCount=36"
 
 # alla fine del comando precedente, dovreste avere nella stessa directory
