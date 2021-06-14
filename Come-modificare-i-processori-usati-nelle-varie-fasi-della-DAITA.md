@@ -53,3 +53,17 @@ sudo systemctl start wrfita
 
 # a questo punto, il servizio è pronto per essere lanciato con le solite modalità
 ```
+
+
+Alcune altre note:
+
+1) il numero di processori di wrf.exe è da considerare 'per nodo', e viene automaticamente moltiplicato per 2 o 3 in base al numero di nodi che si usano in una run.
+
+
+2) da_wrfvar.exe viene eseguito in parallelo sui 3 server, ogni server esegue indipendentemente uno o più dei domini, con questo criterio:
+* run ad 1 server: tutti e 3 i domini su timoteo (in serie)
+* a 2 server: 1 e 3 su timoteo (in serie), 2 su jimcorvo
+* a 3 server: 1 su timoteo, 2 su jimcorvo, 3 su dumbo 
+
+
+
