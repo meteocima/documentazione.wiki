@@ -1,5 +1,6 @@
 Il numero di processori è configurato tramite questo set di costanti:
 
+```go
 // geogrid.exe
 const GeogridProcCount int = 36
 
@@ -14,6 +15,7 @@ const WrfdaProcCount int = 50
 
 // real.exe
 const RealProcCount int = 36
+```
 
 Per variare il numero di processori è necessario ricompilare lo script:
 
