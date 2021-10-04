@@ -1,5 +1,10 @@
 # Ambiente e directories
 
+Questo è uno schema di come funziona la run Open Loop:
+
+![WRF OL.jpg](WRF OL.jpg)
+
+
 La run open loop gira su Dumbo per la parte WPS, 
 e su Galileo 100 per la parte WRF.
 
