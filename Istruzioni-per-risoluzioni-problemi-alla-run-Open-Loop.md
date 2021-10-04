@@ -1,5 +1,53 @@
+# Ambiente e directories
+
 La run open loop gira su Dumbo per la parte WPS, 
 e su Galileo 100 per la parte WRF.
+
+Gli script sono posizionati in un percorso fisso sul server Galileo100: `$WORK/scripts`.
+
+E' possibile scaricarli direttamente da github se dovessero essere ripristinati:
+
+```bash
+cd $WORK
+git clone https://github.com/meteocima/ol-2021
+```
+
+Inoltre, in `$WORK` devono essere presenti le seguenti directories:
+
+* prg - contiene i vari binari utilizzati dalla catena
+* prg/WRF-3.9.1.1 - WRF con registry modificato, compilato con compilatori Intel. 
+    I sorgenti possono essere recuperati da https://github.com/meteocima/WRF/tree/v3.9.1.1-cima
+    se fosse necessario ricompilare WRF con le stesse modifiche.
+* prg/deps - le dependency utilizzate da WRF-3.9.1.1 e UPP
+* prg/UPP-v2.2 - binari di UPP
+
+Queste directories contengono invece la run vera e propria e vengono create a run-time dagli script
+ogni mattina:
+
+* $WORK/ol - contiene la work directory di WRF
+* $WORK/ol/UPPV2.2 - work directory di UPP per tutte le ore da elaborare
+
+## Elenco degli script
+
+* __slurm_plotmap.template__ 
+template dello script sbash per eseguire il postprocessing python. Lo script `setReservation.sh` lo copia in $WORK/ol/slurm_ppp.sh con la reservation corretta.
+* __scriptWrf.template__ 
+template dello script sbash per eseguire WRF. Lo script `setReservation.sh` lo copia in $WORK/ol con la reservation corretta.
+* __run_upp.template__ 
+template dello script sbash per eseguire WRF. Lo script `setReservation.sh` lo copia in $WORK/ol/UPPV2.2/run_upp con la reservation corretta.
+* __clean.sh__
+preparare una nuova work dir in $WORK/ol. Se una directory
+$WORK/ol e' gia' esistente, viene rinominata in $WORK/ol.bak.Eventuali directory $WORK/ol.bak pre-esistenti sono cancellate.
+* __python_post_processing.py__
+Script python per eseguire il post processing. 
+Viene eseguito in `slurm_plotmap.template`
+* __setReservation.sh__
+Copia tutti i templates $WORK/ol/slurm_ppp.sh con la reservation corretta.
+Dopodiche' esegue $WORK/ol/scriptWrf per avviare la 
+run WRF. 
+* __script_upp.sh__
+Crea uno script upp per eseguire il postprocessing di un'ora specifica. Lo script viene creato in $WORK/ol/UPPV2.2/run_upp<NN>.
+
 
 
 # Problemi nella delivery finale a Dewetra
