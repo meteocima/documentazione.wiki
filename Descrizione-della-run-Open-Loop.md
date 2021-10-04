@@ -2,7 +2,7 @@
 
 Questo è uno schema di come funziona la run Open Loop:
 
-![WRF OL.jpg](WRF OL.jpg)
+![WRF OL.jpg](https://github.com/meteocima/documentazione/blob/master/WRF%20OL.jpg)
 
 
 La run open loop gira su Dumbo per la parte WPS, 
