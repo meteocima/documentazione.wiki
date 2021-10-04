@@ -34,7 +34,26 @@ __Dominio 1:__
 sudo ssh -i /home/wrfprod/.ssh/id_rsa.wrfprod wrfprod@130.251.104.19 ls /share/archivio/experience/WRF_WORLD/Native
 ```
 
-# Come riavviare il monitor sulla 213
+# Il monitor sulla 213
 
-Sulla 213, si puo' usare il comando `sudo systemctl restart wrfm` per riavviare il monitor Go della OL.
+Sulla 213, si puo' usare questo comando per riavviare il monitor Go della OL:
+
+```
+sudo systemctl restart wrfm
+```
+
+Il monitor rimane di default inattivo. 
+Per attivare il monitoraggio della run odierna, usare questo comando:
+
+```
+wget -O - http://localhost:8082/api/monitor-today
+```
+
+Per visualizzare il log del monitor:
+
+```
+sudo journalctl -u wrfm -n 2000 -f
+```
+
+
 
