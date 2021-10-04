@@ -55,5 +55,23 @@ Per visualizzare il log del monitor:
 sudo journalctl -u wrfm -n 2000 -f
 ```
 
+# Processi di postprocessing UPP.
+
+Per rilanciare i processi di postprocessing su Galileo 100, dalle ore START ad END, si può usare sulla 213
+questo comando:
+
+```bash
+wget -O - http://localhost:8082/api/upp/YYYYMMDDHH/a/START/END
+```
+
+per la OL, il comando precedente funziona solo se la run è ancora in corso, altrimenti
+è necessario fare prima:
+ 
+```bash
+wget -O - http://localhost:8082/api/start-today
+```
+
+per riavviare la run odierna del monitor ma in una modalità "spenta", che esegue solo gli upp 
+quando attivati manualmente con chiamate a /api/upp
 
 
