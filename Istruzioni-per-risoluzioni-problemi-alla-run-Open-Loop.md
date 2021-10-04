@@ -49,6 +49,17 @@ Per attivare il monitoraggio della run odierna, usare questo comando:
 wget -O - http://localhost:8082/api/monitor-today
 ```
 
+Il monitor è un semplice "osservatore" che si limita a scaricare i risultati man mano che li trova e lanciare per ognuno i processi UPP su Galileo.
+Per far ripartire WPS e run su Galileo, è necessario collegarsi a Dumbo e lanciare come root questo processo:
+
+```bash
+sudo /root/wps19.sh
+```
+
+fare attenzione perchè questo script rilancia, alla fine del WPS per la OL, anche la run ITA. Commentare il comando alla fine dello script nel caso lo si debba lanciare a mano.
+
+
+
 Per visualizzare il log del monitor:
 
 ```
