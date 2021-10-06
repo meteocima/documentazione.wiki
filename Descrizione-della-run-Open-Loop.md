@@ -142,7 +142,8 @@ quando attivati manualmente con chiamate a /api/upp
 
 Per ricreare da capo la directory UPP,
 fare il login su Galileo100, e quindi eseguire
-i seguenti comandi:
+i comandi qui sotto.
+In caso sia necessario, riavviare anche il monitor sulla 213 come spiegato sopra.
 
 
 ```bash
