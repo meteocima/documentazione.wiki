@@ -139,3 +139,27 @@ per riavviare la run odierna del monitor ma in una modalità "spenta", che esegu
 quando attivati manualmente con chiamate a /api/upp
 
 
+Per ricreare da capo la directory UPP,
+fare il login su Galileo100, e quindi eseguire
+i seguenti comandi:
+
+
+```bash
+# move to ol workdir
+cd $WORK/ol
+
+# remove and recreate UPP workdir
+rm -rf UPPV2.2/
+mkdir UPPV2.2/
+
+# copy UPP template, and set current
+# day reservation name
+cp ../scripts/run_upp.template UPPV2.2/run_upp
+export LC_TIME="en_US.UTF-8"
+export DT_NOW=${1:-`date -u`}
+export DAY_NOW=${DT_NOW:0:3}
+sed -i 's@$reservationDate@'"$DAY_NOW"'@g' UPPV2.2/run_upp
+
+# copy UPP script
+ln -fs $WORK/scripts/script_upp.sh .
+```
