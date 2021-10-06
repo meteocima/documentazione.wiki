@@ -138,6 +138,7 @@ wget -O - http://localhost:8082/api/start-today
 per riavviare la run odierna del monitor ma in una modalità "spenta", che esegue solo gli upp 
 quando attivati manualmente con chiamate a /api/upp
 
+# Ricreare l'ambiente UPP da capo su G100
 
 Per ricreare da capo la directory UPP,
 fare il login su Galileo100, e quindi eseguire
