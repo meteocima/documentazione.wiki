@@ -2,11 +2,7 @@
 ```    
     cd /data/safe/everest.galizia/WPS
     wps.sh YYYYMMDDHH
-    Singularity> cp -rvp /wpswd/* /cmd
-    Singularity> cd /cmd
-    Singularity> bash common-start.sh
-    Singularity> exit
-    cp -rv cmd/inputs/YYYYMMDDHH ../workdir/inputs/
+    cp -rv output/YYYYMMDDHH ../workdir/inputs/
     cd ../workdir
 ```
 * modificare workdir/inputs/arguments.txt ed inserire la data che si vuole eseguire, nel formato YYYYMMDDHH
