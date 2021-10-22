@@ -2,7 +2,7 @@
 ```    
     cd /data/safe/everest.galizia/WPS
     wps.sh YYYYMMDDHH
-    cp -rv output/YYYYMMDDHH ../workdir/inputs/
+    mv output/YYYYMMDDHH ../workdir/inputs/
     cd ../workdir
 ```
 * modificare workdir/inputs/arguments.txt ed inserire la data che si vuole eseguire, nel formato YYYYMMDDHH
