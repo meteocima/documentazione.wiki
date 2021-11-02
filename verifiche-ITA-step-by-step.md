@@ -69,10 +69,10 @@ h) su 213: sudo journalctl -u wrfita-2021 -n 215 -f
 i) su 213: sudo systemctl restart wrfita
 
 l) su 213, come user wrfprod: 
-
+```
 per la run delle 0:00 sudo ssh -i ~wrfprod/.ssh/id_rsa.wrfprod wrfrepo@54.194.166.92 ls -lh /share/wrfda-ita/
 per la run delle 12:00 sudo ssh -i ~wrfprod/.ssh/id_rsa.wrfprod wrfrepo@54.194.166.92 ls -lh /share/wrfda-ita-12/
 49 files grib fra 14 e 16 Mb l'uno. 4 file indexN.txt, che devono contenere nomi file della dozzina N
-
+```
 m) 
 
