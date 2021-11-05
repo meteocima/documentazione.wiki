@@ -1,6 +1,9 @@
 * Preparare initial e boundary:
 ```    
     cd /data/safe/everest.galizia/WPS
+
++++ eventualmente ### rm -rf output/* +++++
+
     wps.sh YYYYMMDDHH
     mv output/YYYYMMDDHH ../workdir/inputs/
     cd ../workdir
