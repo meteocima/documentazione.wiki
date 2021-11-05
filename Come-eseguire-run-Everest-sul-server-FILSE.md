@@ -21,7 +21,7 @@ mv WRFDA/* observations/
 ```
 ml gcc-8.3.1/WRF-KIT
 ml aocl-2.2-5_gcc
-./wrfda-runner -p DA .
+nohup ./wrfda-runner -p DA . & +++ modifica Anto per avere i log salvati e la shell che può "scadere"
 ```
 
 * I risultati si troveranno nella directory YYYYMMDDHH/wrfHH.
