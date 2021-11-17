@@ -34,9 +34,9 @@ UPP su G100, e dopodichè riavviare il monitor sulla 213 (h)
 6) Controllare il log del monitor sulla 213, verificare che stia tentando di eseguire i processi UPP e che stia scaricando i risultati. (i)
 Se li sta scaricando, procedere alla verifica 7). Altrimenti contattare Lanucara e segnalare il problema di download
 
-7) Verificare che i risultati siano uploadati sulla nostra macchina AWS (l), e che siano creati i file degli indici correttamente. Verificare che i file siano caricati anche su Dewetra (m) e server VdA (n).
+7) Verificare che i risultati siano uploadati sulla nostra macchina AWS (l), e che siano creati i file degli indici correttamente. Verificare che i file siano caricati anche su Dewetra (m) e server VdA (n) e server ARPAL (g).
 Se i file non sono caricati su macchina AWS o su Dewetra, scrivere mail a Pintus e segnalare il problema.
-Se i file non sono caricati sulla macchina VdA, provare a scrivere a VdA o sentire Pintus
+Se i file non sono caricati sulla macchina VdA o ARPAL, provare a scrivere a VdA  o ARPAL o sentire Pintus
 
 
 a) su 213: ls -l /var/local/gfs/2021/10/11/0000/ol
@@ -73,5 +73,10 @@ m)
 
 n) su 213, come user wrfprod: sftp -i ~/.ssh/id_rsa.parodiproject cf-acrotec@77.43.36.2 <<EOF
 ls ../WRF  
+exit
+EOF
+
+g)  su 213, come user wrfprod: sudo sftp -i /root/.ssh/id_rsa.parodiproject cima@cfftp.arpal.gov.it <<EOF
+ls WRF  
 exit
 EOF
