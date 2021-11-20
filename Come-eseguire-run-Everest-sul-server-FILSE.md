@@ -5,10 +5,14 @@
 +++ eventualmente rm -rf output/* +++++
 
     wps.sh YYYYMMDDHH
+
++++ prova a capire come lavorare con l'arguments, così fai più date insieme +++++
+
     mv output/YYYYMMDDHH ../workdir/inputs/
     cd ../workdir
 ```
 * modificare workdir/inputs/arguments.txt ed inserire la data che si vuole eseguire, nel formato YYYYMMDDHH
+** per fare più date nello stesso run, aggiungi in sequenza diverse date (ma preparati WPS e obs prima!)
 
 * scaricare i file di osservazioni necessari per tutte le date richieste:
 ```
