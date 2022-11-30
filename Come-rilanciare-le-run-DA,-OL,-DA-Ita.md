@@ -75,7 +75,11 @@ _sostituire data/ora con quella appropriata, ed HOURS con il numero di ore total
 
 __per la da ita usare:__
 ```bash
-wget -O - http://localhost:8092/api/upp/YYYYMMDDHH/a/START/END
+wget -O - http://localhost:2021/api/out/postproc-today-redo/<HOUR> 
+```
+per la run delle 00, oppure per la run delle 12, usare:
+```bash
+wget -O - http://localhost:2021/api/out/postproc-today-12-redo/<HOUR> 
 ```
 
 __e per la OL usare:__
