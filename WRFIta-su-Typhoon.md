@@ -19,6 +19,11 @@ una sottodirectory per ogni run, i cui nomi sono nel formato 2023-07-14-06. La d
   - wrfda.toml - file di configurazione del processo go del monitor principale
   - wrfita - binario del processo go del monitor principale
   - wrfita-2021 - binario del processo go per l'esecuzione del postprocessing UPP
+
+* summer,fall,winter,spring - matrici di covarianza per la da
+* wrfda-ita, wrfda-ita-12 - contengono i file grib risultanti dal postprocessing UPP, per le run rispettivamente delle 00 e 12. A regime i files non saranno copiati piú in queste directories ma saranno caricati sulla nostra macchina AWS
+* regrid_wrf - contiene i file netcdf risultanti dal postprocessing cdo per la delivery a dewetra. A regime i files non saranno copiati piú in queste directories ma saranno caricati sulla 19
+
 # Software
 # Schedulazione
 # Utenti
