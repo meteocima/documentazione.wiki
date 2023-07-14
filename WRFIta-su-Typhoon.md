@@ -9,16 +9,16 @@ una sottodirectory per ogni run, i cui nomi sono nel formato 2023-07-14-06. La d
 * workdir/upp - ha al suo interno una directory per ogni data che contiene tutte le work directory del postprocessing con UPP. Ogni file orario prodotto viene elaborato in una sua sotto directory specifica, nominata con il numero progressivo dell'ora
 
 * bin - contiene tutti i binari go dei processi di monitoraggio, script bash utilizzati per lanciare le run, e file di configurazione delle varie parti del sistema. In particolare abbiamo:
-- cdo_wrfita-*.txt - Files di configurazione del regrid con cdo
-- hostfile - file contenente i nodi di calcolo usati per le run
-- *.template - template delle varie namelist per le fasi
-- run-today-job-00.sh run-today-job-12.sh - script bash per lanciare le run
-- run-upp.sh - script bash per eseguire il processo UPP
-- send_to_dds_ita.sh - script bash che esegue il postprocessing finale dei files AUX per dewetra
-- wrfda-2021.toml - file di configurazione del processo go per l'esecuzione del postprocessing UPP
-- wrfda.toml - file di configurazione del processo go del monitor principale
-- wrfita - binario del processo go del monitor principale
-- wrfita-2021 - binario del processo go per l'esecuzione del postprocessing UPP
+  - cdo_wrfita-*.txt - Files di configurazione del regrid con cdo
+  - hostfile - file contenente i nodi di calcolo usati per le run
+  - *.template - template delle varie namelist per le fasi
+  - run-today-job-00.sh run-today-job-12.sh - script bash per lanciare le run
+  - run-upp.sh - script bash per eseguire il processo UPP
+  - send_to_dds_ita.sh - script bash che esegue il postprocessing finale dei files AUX per dewetra
+  - wrfda-2021.toml - file di configurazione del processo go per l'esecuzione del postprocessing UPP
+  - wrfda.toml - file di configurazione del processo go del monitor principale
+  - wrfita - binario del processo go del monitor principale
+  - wrfita-2021 - binario del processo go per l'esecuzione del postprocessing UPP
 # Software
 # Schedulazione
 # Utenti
