@@ -44,11 +44,22 @@ Moduli di sistema per le librerie netcdf e hdf5 ecc.:
 
 Per il postprocessing sono utilizzati UPP, CDO ed NCO:
 
-CDO/1.7.2 - /home/wrfprod/modules/sw/CDO/cdo-1.7.2/
-NCO/5.1.3 - /home/wrfprod/modules/sw/NCO/nco-5.1.3/
-UPP/3.2 - /home/wrfprod/modules/sw/UPP/UPPV3.2/
+* CDO/1.7.2 - /home/wrfprod/modules/sw/CDO/cdo-1.7.2/
+* NCO/5.1.3 - /home/wrfprod/modules/sw/NCO/nco-5.1.3/
+* UPP/3.2 - /home/wrfprod/modules/sw/UPP/UPPV3.2/
+
+Tutti i suddetti software e librerie sono caricabili con il seguente comando:
+```
+ml WRFITA/3.0.0
+```
 
 # Schedulazione
+
+La schedulazione avviene tramite cron, dal nodo wn01.
+
+Lo script /data/safe/wrfita/bin/run-today-job-00.sh viene eseguito alle 01:00 UTC.
+Lo script /data/safe/wrfita/bin/run-today-job-12.sh viene eseguito alle 13:00 UTC.
+
 # Utenti
 # Logs
 # Processi
