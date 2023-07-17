@@ -32,6 +32,11 @@ I software utilizzati sono:
 * WRF 4.1.5 - /home/wrfprod/modules/sw/WRF/WRF-4.1.5-cima
 * WRFDA 4.1.5 - /home/wrfprod/modules/sw/WRFDA/WRFDA-4.1.5-cima
 
+Moduli di sistema per le librerie:
+gcc-8.3.1/WRF-KIT2
+aocl-2.2-5_gcc
+
+
 # Schedulazione
 # Utenti
 # Logs
