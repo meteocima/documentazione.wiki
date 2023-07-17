@@ -32,6 +32,8 @@ I software utilizzati sono:
 * WRF 4.1.5 - /home/wrfprod/modules/sw/WRF/WRF-4.1.5-cima
 * WRFDA 4.1.5 - /home/wrfprod/modules/sw/WRFDA/WRFDA-4.1.5-cima
 
+Librerie utilizzate per WPS
+
 JasPer/4.0.0 - /home/wrfprod/modules/sw/JasPer/jasper-4.0.0
 libpng/1.6.39 - /home/wrfprod/modules/sw/libpng/libpng-1.6.39/
 
@@ -40,6 +42,11 @@ Moduli di sistema per le librerie netcdf e hdf5 ecc.:
 * gcc-8.3.1/WRF-KIT2
 * aocl-2.2-5_gcc
 
+Per il postprocessing sono utilizzati UPP, CDO ed NCO:
+
+CDO/1.7.2 - /home/wrfprod/modules/sw/CDO/cdo-1.7.2/
+NCO/5.1.3 - /home/wrfprod/modules/sw/NCO/nco-5.1.3/
+UPP/3.2 - /home/wrfprod/modules/sw/UPP/UPPV3.2/
 
 # Schedulazione
 # Utenti
