@@ -61,5 +61,13 @@ Lo script /data/safe/wrfita/bin/run-today-job-00.sh viene eseguito alle 01:00 UT
 Lo script /data/safe/wrfita/bin/run-today-job-12.sh viene eseguito alle 13:00 UTC.
 
 # Utenti
+
+Tutto il sistema viene eseguito come utente `wrfprod`. Tutti i files e le directory sono inoltre di proprietá
+del gruppo `meteo`.
+
+Per gestire la schedulazione, riavviare o killare i processi, ci si deve collegare come utente wrfprod, é necessario creare una chiave ssh ed inviarmi la parte pubblica, in modo da autorizzarla.
+
+I files e le directory possono essere letti o scritti da ogni utente del gruppo `meteo`
+
 # Logs
 # Processi
