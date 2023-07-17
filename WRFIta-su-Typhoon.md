@@ -25,6 +25,13 @@ una sottodirectory per ogni run, i cui nomi sono nel formato 2023-07-14-06. La d
 * regrid_wrf - contiene i file netcdf risultanti dal postprocessing cdo per la delivery a dewetra. A regime i files non saranno copiati piú in queste directories ma saranno caricati sulla 19
 
 # Software
+
+I software utilizzati sono:
+
+* WPS 4.1 - /home/wrfprod/modules/sw/WPS/WPS-4.1-smooth
+* WRF 4.1.5 - /home/wrfprod/modules/sw/WRF/WRF-4.1.5-cima
+* WRFDA 4.1.5 - /home/wrfprod/modules/sw/WRFDA/WRFDA-4.1.5-cima
+
 # Schedulazione
 # Utenti
 # Logs
