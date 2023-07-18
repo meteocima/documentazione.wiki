@@ -60,6 +60,8 @@ La schedulazione avviene tramite cron, dal nodo wn01.
 Lo script /data/safe/wrfita/bin/run-today-job-00.sh viene eseguito alle 01:00 UTC.
 Lo script /data/safe/wrfita/bin/run-today-job-12.sh viene eseguito alle 13:00 UTC.
 
+Per eseguire una delle run manualmente, utilizzare screen dal nodo wn01, oppure in alternativa aggiungere una riga adhoc alla crontab, avendo cura di rimuoverla una volta partita la simulazione.
+
 # Utenti
 
 Tutto il sistema viene eseguito come utente `wrfprod`. Tutti i files e le directory sono inoltre di proprietá
