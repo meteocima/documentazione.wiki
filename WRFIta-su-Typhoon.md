@@ -70,4 +70,9 @@ Per gestire la schedulazione, riavviare o killare i processi, ci si deve collega
 I files e le directory possono essere letti o scritti da ogni utente del gruppo `meteo`
 
 # Logs
+
+I log di ogni run sono divisi in due files che si trovano all'interno della directory principale.
+Il primo file contiene il log del postprocessing con cdo, e si chiama YYYYMMDDYY.log.out, dove la data si riferisce a quella della prima assimilazione.
+Il secondo file contiene il log del postprocessing con UPP, e si chiama YYYYMMDDYY-UPP.log.out , dove la data si riferisce a quella della forecast.
+
 # Processi
