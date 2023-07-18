@@ -71,6 +71,9 @@ Per gestire la schedulazione, riavviare o killare i processi, ci si deve collega
 
 I files e le directory possono essere letti o scritti da ogni utente del gruppo `meteo`
 
+Il login avviene al nodo di login, con indirizzo 130.251.104.81. Da lí si puó passare al primo nodo di calcolo, dove girano i processi Go, dando `ssh wn01`
+
+
 # Logs
 
 I log di ogni run sono divisi in due files che si trovano all'interno della directory principale.
