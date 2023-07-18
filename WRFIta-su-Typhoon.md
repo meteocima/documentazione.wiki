@@ -84,3 +84,13 @@ Il secondo file contiene il log del postprocessing con UPP, e si chiama YYYYMMDD
 
 I due processi principali sono `wrfita`, che esegue il postprocessing con cdo, e `wrfita-2021`, che lo esegue con UPP.
 
+# Comandi utili
+
+* Per killare una run, usare `pkill wrfita`
+* Per rilanciare una run, usare i comandi 
+* Per rilanciare un postprocess UPP, usare bin/run-upp.sh <progr ora> <dir sorgente> <data + ora>
+
+
+
+
+
