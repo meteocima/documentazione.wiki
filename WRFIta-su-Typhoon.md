@@ -78,3 +78,6 @@ Il primo file contiene il log del postprocessing con cdo, e si chiama YYYYMMDDYY
 Il secondo file contiene il log del postprocessing con UPP, e si chiama YYYYMMDDYY-UPP.log.out , dove la data si riferisce a quella della forecast.
 
 # Processi
+
+I due processi principali sono `wrfita`, che esegue il postprocessing con cdo, e `wrfita-2021`, che lo esegue con UPP.
+
