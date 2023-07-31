@@ -78,7 +78,7 @@ Il login avviene al nodo di login, con indirizzo 130.251.104.81. Da lí si puó 
 
 I log di ogni run sono divisi in due files che si trovano all'interno della directory principale.
 Il primo file contiene il log del postprocessing con cdo, e si chiama YYYYMMDDYY.log.out, dove la data si riferisce a quella della prima assimilazione.
-Il secondo file contiene il log del postprocessing con UPP, e si chiama YYYYMMDDYY-UPP.log.out , dove la data si riferisce a quella della forecast.
+Il secondo file contiene il log del postprocessing con UPP, e si chiama YYYYMMDDHH-UPP.log.out , dove la data si riferisce a quella della forecast.
 
 # Processi
 
@@ -87,9 +87,9 @@ I due processi principali sono `wrfita`, che esegue il postprocessing con cdo, e
 # Comandi utili
 
 * Per killare una run, usare `pkill wrfita`
-* Per rilanciare una run, usare i comandi 
+* Per rilanciare una run, usare i comandi /data/safe/wrfita/bin/run-today-job-00.sh o /data/safe/wrfita/bin/run-today-job-12.sh. E' opportuno eseguirli all'interno di screen per evitare che la run si interrompa alla chiusura del terminale. 
 * Per rilanciare un postprocess UPP, usare bin/run-upp.sh <progr ora> <dir sorgente> <data + ora>
-
+* Per rilanciare un postprocess CDO, bin/postproc-aux YYYYMMDDHH <progr ora>
 
 
 
