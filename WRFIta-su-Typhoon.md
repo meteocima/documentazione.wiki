@@ -92,5 +92,3 @@ I due processi principali sono `wrfita`, che esegue il postprocessing con cdo, e
 * Per rilanciare un postprocess CDO, bin/postproc-aux YYYYMMDDHH <progr ora>
 
 
-
-
