@@ -88,7 +88,6 @@ I due processi principali sono `wrfita`, che esegue il postprocessing con cdo, e
 
 * Per killare una run, usare `pkill wrfita`
 * Per rilanciare una run, usare i comandi /data/safe/wrfita/bin/run-today-job-00.sh o /data/safe/wrfita/bin/run-today-job-12.sh. E' opportuno eseguirli all'interno di screen per evitare che la run si interrompa alla chiusura del terminale. 
-* Per rilanciare un postprocess UPP, usare ```bin/run-upp.sh 'progr ora' 'dir sorgente' 'data + ora'```
-* Per rilanciare un postprocess CDO, ```bin/postproc-aux YYYYMMDDHH 'progr ora'```
-
+* Per rilanciare un postprocess UPP, caricare il modulo WRFITA e poi usare ```bin/run-upp.sh 'progr ora' 'dir sorgente' 'data + ora'```
+* Per rilanciare un postprocess CDO, caricare il modulo WRFITA e poi usare ```bin/postproc-aux YYYYMMDDHH 'progr ora'```
 
