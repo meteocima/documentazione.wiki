@@ -93,4 +93,4 @@ I due processi principali sono `wrfita`, che esegue il postprocessing con cdo, e
 * Per rilanciare un postprocess UPP, caricare il modulo WRFITA e poi usare ```bin/run-upp.sh 'progr ora' 'dir sorgente' 'data + ora'```
 * Per rilanciare un postprocess CDO, caricare il modulo WRFITA e poi usare ```bin/postproc-aux YYYYMMDDHH 'progr ora'```
 
-* per rilanciare il download gfs, usare il comado /home/wrfprod/bin/nc-gfs HHdalcron o dascreen
+* per rilanciare il download gfs, usare il comado /home/wrfprod/bin/nc-gfs HH dal cron o da screen
