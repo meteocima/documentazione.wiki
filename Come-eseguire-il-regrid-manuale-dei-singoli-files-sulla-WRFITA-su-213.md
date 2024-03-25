@@ -1,9 +1,4 @@
-
-
-
-
- 
-__Attenzione! Solo il comando donio 2 x 213 é stato testato__
+__Attenzione! Solo il comando per il dominio 2 x 213 é stato testato__
 
 # Sulla 213
 
