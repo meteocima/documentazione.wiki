@@ -10,6 +10,7 @@ cd /home/antonio/wrf_liguria/regrid_wrf; cdo -f nc4c setreftime,2000-01-01,OO:OO
 ```
 
 (1) questo formato va sostituito con la data/ora di inizio della forecast. < e > non devono far parte del testo finale
+
 (2) questo formato va sostituito con la data/ora specifica del file che si vuole elaborare
 
 NN rappresenta il numero sequenziale del file che si vuole rigrigliare
