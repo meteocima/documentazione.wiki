@@ -1,7 +1,10 @@
 ## Dominio 2
 
-cd /home/antonio/wrf_liguria/regrid_wrf; cdo -f nc4c setreftime,2000-01-01,OO:OO:OO -setcalendar,standard -remapbil,/home/wrfprod/cdo_wrfita-d02_grid_75.txt -selgrid,1 /var/local/wrfita/wrfD02-<DDMMYYYY_HH (1)>UTC/auxhist23_d02_<YYYY-MM-DD_HH (2)>\:00\:00 /home/antonio/wrf_liguria/regrid_wrf/rg_wrfita-<DDMMYYYY_HH (1)>UTC/sft_rftm_rg_wrfita_aux_d02_<YYYY-MM-DD_HH (2)>_<NN>
+Il processo va eseguito come utente `antonio`
 
+```bash
+cd /home/antonio/wrf_liguria/regrid_wrf; cdo -f nc4c setreftime,2000-01-01,OO:OO:OO -setcalendar,standard -remapbil,/home/wrfprod/cdo_wrfita-d02_grid_75.txt -selgrid,1 /var/local/wrfita/wrfD02-<DDMMYYYY_HH (1)>UTC/auxhist23_d02_<YYYY-MM-DD_HH (2)>\:00\:00 /home/antonio/wrf_liguria/regrid_wrf/rg_wrfita-<DDMMYYYY_HH (1)>UTC/sft_rftm_rg_wrfita_aux_d02_<YYYY-MM-DD_HH (2)>_<NN>
+```
 
 (1) questo formato va sostituito con la data/ora di inizio della forecast. < e > non devono far parte del testo finale
 (2) questo formato va sostituito con la data/ora specifica del file che si vuole elaborare
