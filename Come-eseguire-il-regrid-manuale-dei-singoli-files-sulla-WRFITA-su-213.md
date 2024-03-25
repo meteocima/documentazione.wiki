@@ -1,3 +1,5 @@
+# Sulla 213
+
 ## Dominio 2
 
 Il processo va eseguito come utente `antonio`. Il comando va inserito su una sola linea. Qui é diviso per renderlo leggibile:
@@ -32,3 +34,6 @@ cd /home/antonio/wrf_liguria/regrid_wrf; cdo -f nc4c setreftime,2000-01-01,OO:OO
 (2) questo formato va sostituito con la data/ora specifica del file che si vuole elaborare
 
 NN rappresenta il numero sequenziale del file che si vuole rigrigliare
+
+
+# Su Typhoon
