@@ -12,4 +12,11 @@ bash < <(curl -s -S -L https://raw.githubusercontent.com/moovweb/gvm/master/bins
 
 ```
 gvm install go1.22.4 -B
+gvm use go1.22.4 --default
+```
+
+verificare la versione installata con:
+
+```
+go version
 ```
