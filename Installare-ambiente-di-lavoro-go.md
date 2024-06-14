@@ -1,6 +1,6 @@
 1) Installare GVM
 
-[https://github.com/moovweb/gvm](Go Version Manager)
+[Go Version Manager](https://github.com/moovweb/gvm)
 
 Se si usa bash, installare con: 
 
