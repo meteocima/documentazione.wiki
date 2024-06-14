@@ -7,3 +7,9 @@ Se si usa bash, installare con:
 ```
 bash < <(curl -s -S -L https://raw.githubusercontent.com/moovweb/gvm/master/binscripts/gvm-installer)
 ```
+
+2) Installare ultima versione di Go (attualmente 1.22.4)
+
+```
+gvm install go1.22.4 -B
+```
