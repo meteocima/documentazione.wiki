@@ -4,8 +4,17 @@
 
 Questo è uno schema di come funziona la run Open Loop:
 
+> __!ATTENZIONE! Questo schema dá un'idea del funzionamento generale del sistema, ma non é aggiornato. Fare riferimento alle istruzioni nella pagina per capire il funzionamento corrente della run__
 
 ![WRF OL.jpg](https://github.com/meteocima/documentazione/blob/master/WRF%20OL.jpg)
+
+
+## Repositories
+
+La run é divisa in questi due repositories. Gran parte di questa documentazione é una copia delle istruzioni nei rispettivi readme: 
+
+1) https://github.com/meteocima/ol-2021 - script bash e python per l'esecuzione della run su Dumbo e Galileo
+2) https://github.com/meteocima/wrfol - script Go per il monitor della run
 
 
 ## Descrizione e comandi utili
