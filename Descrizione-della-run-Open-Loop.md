@@ -146,7 +146,7 @@ di creare nuove directories.
 ### Dumbo
 
 * Lo script `wps-g100.sh` deve essere copiato in /root/wps-g100.sh. Da questo percorso
-viene eseguito dal cron dell'utente `root`. Vedere [Come modificare la crontab](Come modificare la crontab) per modificare cambiare orario di esecuzione o disabilitare.
+viene eseguito dal cron dell'utente `root`. Vedere [Come modificare la crontab](#come-modificare-la-crontab) per modificare cambiare orario di esecuzione o disabilitare.
 * In /root/WPS e /root/WRFV3 devono essere presenti le versioni di WRF e WPS utilizzate per il preprocessing.
 * La working directory del sistema di preprocessing su DUMBO é `/var/local/wps`
 * La directory /root/WPS contiene, oltre i binaries di WPS, anche i templates delle namelists usate dai processi. Questi file
@@ -197,7 +197,7 @@ Se fosse necessario recuperare la chiave, essa é presente su drihm, in questo p
 ### Su Dumbo
 
 * __wps-g100.sh__ 
-Script che esegue su Dumbo i processi WPS di pre-processing. Deve essere copiato in `/root`. Da qui viene eseguito dal cron dell'utente `root`
+Script che esegue su Dumbo i processi WPS di pre-processing. Deve essere copiato in `/root`. Da qui viene eseguito dal cron dell'utente `root`. Vedere [Come modificare la crontab](#come-modificare-la-crontab) per modificare cambiare orario di esecuzione o disabilitare.
 Questo script richiama, via SSH, lo script `clean` su Galileo100 per preparare la work dir in $WORK/ol.
 Finito il preprocessing, questo script avvia il monitor `WRFM` su `drihm` e via SSH esegue `setReservation.sh` su Galileo per avviare la run principale WRF.
 
