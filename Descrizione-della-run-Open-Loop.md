@@ -146,12 +146,25 @@ di creare nuove directories.
 ### Dumbo
 
 * Lo script `wps-g100.sh` deve essere copiato in /root/wps-g100.sh. Da questo percorso
-viene eseguito dal cron dell'utente `root`.
+viene eseguito dal cron dell'utente `root`. Vedere [Come modificare la crontab](Come modificare la crontab) per modificare cambiare orario di esecuzione o disabilitare.
 * In /root/WPS e /root/WRFV3 devono essere presenti le versioni di WRF e WPS utilizzate per il preprocessing.
 * La working directory del sistema di preprocessing su DUMBO é `/var/local/wps`
 * La directory /root/WPS contiene, oltre i binaries di WPS, anche i templates delle namelists usate dai processi. Questi file
   sono `namelist.input` e `namelist.wps`. Lo script `wps-g100.sh` imposta le date corrette in queste namelist, le utilizza per eseguire
   WPS, e quindi egsegue l'upload di `namelist.input` su G100 per la successiva esecuzione di WRF.
+
+### Come modificare la crontab.
+
+Lo script `wps-g100.sh` viene eseguito tramite il cron dell'utente `root`. 
+
+Se fosse necessario disabilitarne la partenza o modificare l'orario, eseguire su Dumbo il seguente comando per modificare la crontab:
+
+```bash
+sudo crontab -e
+```
+
+Questo comando aprirá `vi` e vi consentirá di disabilitare il comando (commentando tutta la linea con un carattere #) oppure di modificare l;orario di partenza.
+La crontab sará modificata automaticamente alla chiusura di `vi`.
 
 ## Elenco dei files
 
