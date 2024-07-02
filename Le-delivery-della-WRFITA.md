@@ -36,6 +36,9 @@ I file di destinazione devono mantenere lo stesso nome dei file AUX originali di
 
 ## delivery grib su server AWS
 
+/usr/local/wrfita-2021/run-upp.sh [35 /usr/local/wrfita-2021/results/wrfout-02072024_00UTC/wrfout_d03_2024-07-03_11:00:00 2024-07-03_11:00:00]
+
+
 
 ## come accedere ai vari server
 
