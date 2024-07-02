@@ -75,9 +75,9 @@ Lo script run-upp linkato sopra include giá questo comando.
 
 Il sistema sulla 213 utilizza queste chiavi SSH per accedere ai vari server:
 
-* Accesso alla 19, come utente wrfprod - /home/wrfprod/.ssh/id_rsa.wrfprod
-* Accesso a server AWS, come utente wrfrepo - /home/wrfprod/.ssh/id_rsa.wrfprod
-* Accesso alla 67 per delivery idro - /home/wrfprod/.ssh/id_rsa_idro
+* Accesso alla 19, come utente `wrfprod` - /home/wrfprod/.ssh/id_rsa.wrfprod
+* Accesso a server AWS, come utente `wrfrepo` - /home/wrfprod/.ssh/id_rsa.wrfprod
+* Accesso alla 67 per delivery idro, come utente `silvestro` - /home/wrfprod/.ssh/id_rsa_idro
 
 L'IP address della macchina AWS é 34.245.16.170
 
