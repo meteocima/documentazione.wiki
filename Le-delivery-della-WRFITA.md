@@ -31,6 +31,8 @@ esegue l'upload del file sulla macchina AWS, nel percorso /share/wrf_repository/
 Solo per la run delle 00, i file AUX del dominio 3 vengono copiati, mano a mano che sono prodotti, nella
 directory /home/silvestro/Flood_Proofs_Italia2p0/MeteoModel/WrfDA/ della macchina 67.
 
+## delivery grib su server AWS
+
 
 ## come accedere ai vari server
 
@@ -41,4 +43,3 @@ Il sistema utilizza queste chiavi SSH per accedere ai vari server:
     server AWS per delivery ARPAP, ARPAL, meteohub ecc. - /home/wrfprod/.ssh/id_rsa.wrfprod
     Server CIMA 67 per delivery Continuum - /home/wrfprod/.ssh/id_rsa_idro
 
-## delivery grib su server AWS
