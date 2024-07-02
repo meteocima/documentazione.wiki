@@ -45,7 +45,7 @@ Per ogni file wrfout prodotto, viene eseguito il regrid utilizzando questo scrip
 
 Lo script si puó trovare anche [qui](https://github.com/meteocima/wrfita/blob/2021/scripts/run-upp.sh)
 
-Lo script produce in output un file chiamato `regridded.grb2`. Di questo file deve essere 
+Lo script produce in output un file chiamato `WRFPRS<NUM PROGR ORA>.d03`. Di questo file deve essere 
 eseguito l'upload sulla macchina AWS, rinominandolo `wrfcima_YYYYMMDDHH-<NUM PROGR ORA>.grb2`.
 La directory in cui copiare il file é `/share/wrfda-ita-12` per la run delle 12
 e `/share/wrfda-ita` per la run delle 00.
@@ -54,6 +54,20 @@ La delivery é attualmente eseguita in 4 fasi, ognuna composta da 12 ore (la pri
 al completamento dell'upload dei files per tutte le ore di ogni fase, deve essere creato e caricato nella stessa directory della macchina AWS
 un file chiamato indexN.txt dove N rappresenta il progressivo della fase, partendo da 0.
 
+Questi file index devono contenere al loro interno il nome di tutti i files della fase, uno per riga.
+
+I client scaricano i files dalla macchina AWS via http, usando autenticazione HTTP basic, ed una URL differente in base alla run delle 12 o delle 00. I singoli files di una fase possono essere scaricati solo dopo che il relativo file indexN.txt sia stato trovato presente sulla macchina.
+
+UPP puó essere utilizzato sulla macchina Filse dopo aver caricato il relativo modulo con `ml UPP`. É importante utilizzare 
+la versione 4.1 perché risolve alcuni problemi ai files grib che ci segnaló CINECA. La versione 4.1 presente sulla macchiona Filse o quella sulla 213 sono state riconfigurate appositamente per soddisfare le richieste di CINECA.
+
+Sempre per lo stesso motivo, é importante eseguire questo comando sui file finali prodotti da UPP:
+
+```bash
+grib_set -s "Di=2500000,Dj=2500000" <input file> <output file>
+```
+
+Lo script run-upp linkato sopra include giá questo comando.
 
 
 
