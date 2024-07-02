@@ -1,8 +1,32 @@
+La run WRFITA effettua le seguenti deliveries:
 
-* delivery grib su server AWS 
 * delivery netcdf su server AWS 
-* delivery su Dewetra
+* delivery netcdf su Dewetra
+* delivery grib su server AWS 
 * delivery su 67
+
+## delivery netcdf su server AWS e Dewetra
+
+I files AUX sono rigrigliati mano a mano che vengono prodotti da WRF, utilizzando `cdo remapbil`
+con questi modelli: /home/wrfprod/cdo_wrfita-d02_grid_75.txt e /home/wrfprod/cdo_wrfita-d03_grid_25.txt
+rispettivamente per il dominio 2 e 3
+
+Vengono inoltre eseguiti `cdo setreftime,2000-01-01,00:00:00` e `setcalendar,standard`.
+
+I file risultanti da questi comandi sono salvati in /var/local/wrfita/wrfD02-<DATA> e /var/local/wrfita/wrf-<DATA>
+in base al dominio.
+
+Una volta completata la run e regrigliati tutti gli AUX come descritto sopra, viene eseguito questo scripts bash:
+[send_to_dds_ita.sh](https://github.com/meteocima/wrfita/blob/master/scripts/send_to_dds_ita.sh)
+che prende tutti i file precedentemente regrigliati, ne fa il merge in un unico file, calcola e aggiunge le variabili
+RH2 e RAINSUM e dopodiché:
+
+* Per il dominio 2, esegue l'upload del file sulla 19, nel percorso /share/archivio/experience/data/MeteoModels/WRF_DA_ITA_d02
+* Per il dominio 3, esegue l'upload del file sulla 19, nel percorso /share/archivio/experience/data/MeteoModels/WRF_DA_ITA_d03 ed inoltre 
+esegue l'upload del file sulla macchina AWS, nel percorso /share/wrf_repository/wrfita0000 o /share/wrf_repository/wrfita1200 (in base all'orario della run)
+
+
+
 
 Il sistema utilizza queste chiavi SSH per accedere ai vari server:
 
