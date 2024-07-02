@@ -25,11 +25,14 @@ RH2 e RAINSUM e dopodiché:
 * Per il dominio 3, esegue l'upload del file sulla 19, nel percorso /share/archivio/experience/data/MeteoModels/WRF_DA_ITA_d03 ed inoltre 
 esegue l'upload del file sulla macchina AWS, nel percorso /share/wrf_repository/wrfita0000 o /share/wrf_repository/wrfita1200 (in base all'orario della run)
 
+I file devono essere chiamati rg_wrfita_d03-YYYYMMDDHHNN_HHNNUTC.nc e rg_wrfita_d02-YYYYMMDDHHNN_HHNNUTC.nc
+
 
 ## delivery su 67
 
 Solo per la run delle 00, i file AUX del dominio 3 vengono copiati, mano a mano che sono prodotti, nella
 directory /home/silvestro/Flood_Proofs_Italia2p0/MeteoModel/WrfDA/ della macchina 67.
+I file di destinazione devono mantenere lo stesso nome dei file AUX originali di WRF
 
 ## delivery grib su server AWS
 
