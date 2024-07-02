@@ -50,6 +50,9 @@ eseguito l'upload sulla macchina AWS, rinominandolo `wrfcima_YYYYMMDDHH-<NUM PRO
 La directory in cui copiare il file é `/share/wrfda-ita-12` per la run delle 12
 e `/share/wrfda-ita` per la run delle 00.
 
+La delivery é attualmente eseguita in 4 fasi, ognuna composta da 12 ore (la prima fase comprende in piú anche l'ora 0)
+al completamento dell'upload dei files per tutte le ore di ogni fase, deve essere creato e caricato nella stessa directory della macchina AWS
+un file chiamato indexN.txt dove N rappresenta il progressivo della fase, partendo da 0.
 
 
 
