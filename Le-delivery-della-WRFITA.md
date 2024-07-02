@@ -36,8 +36,22 @@ I file di destinazione devono mantenere lo stesso nome dei file AUX originali di
 
 ## delivery grib su server AWS
 
-/usr/local/wrfita-2021/run-upp.sh [35 /usr/local/wrfita-2021/results/wrfout-02072024_00UTC/wrfout_d03_2024-07-03_11:00:00 2024-07-03_11:00:00]
-https://github.com/meteocima/wrfita/blob/2021/scripts/run-upp.sh
+I files wrfout sono rigrigliati mano a mano che vengono prodotti da WRF, utilizzando UPP versione 4.1.
+Per ogni file wrfout prodotto, viene eseguito il regrid utilizzando questo script:
+
+```bash
+/usr/local/wrfita-2021/run-upp.sh <num. progressivo ora wrfout> <path completo wrfout>
+```
+
+Lo script si puó trovare anche [qui](https://github.com/meteocima/wrfita/blob/2021/scripts/run-upp.sh)
+
+Lo script produce in output un file chiamato `regridded.grb2`. Di questo file deve essere 
+eseguito l'upload sulla macchina AWS, rinominandolo `wrfcima_YYYYMMDDHH-<NUM PROGR ORA>.grb2`.
+La directory in cui copiare il file é `/share/wrfda-ita-12` per la run delle 12
+e `/share/wrfda-ita` per la run delle 00.
+
+
+
 
 
 ## come accedere ai vari server
