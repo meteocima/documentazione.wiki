@@ -73,10 +73,11 @@ Lo script run-upp linkato sopra include giá questo comando.
 
 ## come accedere ai vari server
 
-Il sistema utilizza queste chiavi SSH per accedere ai vari server:
+Il sistema sulla 213 utilizza queste chiavi SSH per accedere ai vari server:
 
-    Accesso a 19, timoteo, jimcorvo, dumbo, come utente wrfprod - /home/wrfprod/.ssh/id_rsa.wrfprod
-    Accesso a drihm, come utente antonio - /home/wrfprod/.ssh/id_rsa.parodiproject
-    server AWS per delivery ARPAP, ARPAL, meteohub ecc. - /home/wrfprod/.ssh/id_rsa.wrfprod
-    Server CIMA 67 per delivery Continuum - /home/wrfprod/.ssh/id_rsa_idro
+* Accesso alla 19, come utente wrfprod - /home/wrfprod/.ssh/id_rsa.wrfprod
+* Accesso a server AWS, come utente wrfrepo - /home/wrfprod/.ssh/id_rsa.wrfprod
+* Accesso alla 67 per delivery idro - /home/wrfprod/.ssh/id_rsa_idro
+
+L'IP address della macchina AWS é 34.245.16.170
 
