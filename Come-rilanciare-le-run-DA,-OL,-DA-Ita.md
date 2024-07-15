@@ -54,7 +54,7 @@ _questa chiamata rilancia in automatico la run della giornata corrente_
 
 DA-Ita:
 ```bash
-wget -O - http://localhost:8092/api/da/YYYYMMDDHH/HOURS/3/NUMSERVERS
+wget -O - http://localhost:8095/api/da/YYYYMMDDHH/HOURS/3/NUMSERVERS
 ```
 _sostituire data/ora con quella appropriata, ed HOURS con il numero di ore totale della run (le ore aggiuntive per l'assimilazione sono calcolate in automatico)_
 _Sostituire NUMSERVERS con il numero di server che si vuole utilizzare da 1 a 3. I server utilizzati sono_:
